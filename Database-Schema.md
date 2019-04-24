@@ -15,6 +15,8 @@
 | **column name** | **data type**  | **details**                        |
 | follower_id | integer    | not null, indexed, foreign key |
 | followee_id | integer    | not null, indexed, foreign key |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
 
 * follower_id references users
 * followee_id references users
