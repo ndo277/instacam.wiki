@@ -21,7 +21,7 @@
 
 | posts       |            |                                |
 |-------------|------------|--------------------------------|
-| **column name **| **data type**  | **details**                        |
+| **column name** | **data type**  | **details**                        |
 | id          | integer    | not null, primary key          |
 | user_id     | integer    | not null, indexed, foreign key |
 | image       | binary     | not null                       |
