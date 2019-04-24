@@ -15,3 +15,19 @@
 | **column name** | **data type**  | **details**                        |
 | follower_id | integer    | not null, indexed, foreign key |
 | followee_id | integer    | not null, indexed, foreign key |
+
+* follower_id references users
+* followee_id references users
+
+| posts       |            |                                |
+|-------------|------------|--------------------------------|
+| **column name **| **data type**  | **details**                        |
+| id          | integer    | not null, primary key          |
+| user_id     | integer    | not null, indexed, foreign key |
+| image       | binary     | not null                       |
+| body        | text       |                                |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
+
+* user_id references users
+
