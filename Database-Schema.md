@@ -5,8 +5,9 @@
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | name        | string    | limit: 30 |
-| username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
+| website        | string    |  |
+| bio        | string    | limit: 150  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique                   |
 | created_at      | datetime  | not null                  |
