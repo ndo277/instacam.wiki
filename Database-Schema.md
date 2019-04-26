@@ -2,7 +2,7 @@
 | users           |           |                           |
 |-----------------|-----------|---------------------------|
 | **column name**     | **data type** | **details**                   |
-| id              | integer   | not null, primary key     |
+| id              | integer   | not null, indexed, primary key     |
 | username        | string    | not null, indexed, unique |
 | name        | string    | limit: 30 |
 | email           | string    | not null, indexed, unique |
@@ -18,7 +18,7 @@
 | followings  |            |                                |
 |-------------|------------|--------------------------------|
 | **column name** | **data type**  | **details**                        |
-| id | integer    | not null, primary key |
+| id | integer    | not null, indexed, primary key |
 | follower_id | integer    | not null, indexed, foreign key |
 | followee_id | integer    | not null, indexed, foreign key |
 | created_at  | datetime   | not null                       |
@@ -30,10 +30,9 @@
 | posts       |            |                                |
 |-------------|------------|--------------------------------|
 | **column name** | **data type**  | **details**                        |
-| id          | integer    | not null, primary key          |
+| id          | integer    | not null, indexed, primary key          |
 | user_id     | integer    | not null, indexed, foreign key |
-| image       | binary     | not null                       |
-| body        | text       |                                |
+| caption        | text       |                                |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
@@ -42,7 +41,7 @@
 | likes       |            |                                |
 |-------------|------------|--------------------------------|
 | **column name** | **data type**  | **details**                        |
-| id          | integer    | not null, primary key          |
+| id          | integer    | not null, indexed, primary key          |
 | user_id     | integer    | not null, indexed, foreign key |
 | post_id     | integer    | not null, indexed, foreign key |
 | created_at  | datetime   | not null                       |
@@ -54,7 +53,7 @@
 | comments    |            |                                |
 |-------------|------------|--------------------------------|
 | **column name** | **data type**  | **details**                        |
-| id          | integer    | not null, primary key          |
+| id          | integer    | not null, indexed, primary key          |
 | user_id     | integer    | not null, indexed, foreign key |
 | post_id     | integer    | not null, indexed, foreign key |
 | body        | text       | not null                       |
