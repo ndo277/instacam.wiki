@@ -5,7 +5,7 @@ Welcome to the instacam wiki!
 [Instacam Live](www.google.com)
 
 * [Database Schema](https://github.com/ndo277/instacam/wiki/Database-Schema)
-* [Sample State](www.google.com)
+* [Sample State](https://github.com/ndo277/instacam/wiki/Sample-State)
 
 
 
