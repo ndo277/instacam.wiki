@@ -27,12 +27,13 @@
 * follower_id references users
 * followee_id references users
 
-| posts       |            |                                |
+## `posts`
+
+| column name | data type  | details                        |
 |-------------|------------|--------------------------------|
-| **column name** | **data type**  | **details**                        |
-| id          | integer    | not null, indexed, primary key          |
+| id          | integer    | not null, indexed, primary key |
 | user_id     | integer    | not null, indexed, foreign key |
-| caption        | text       |                                |
+| caption     | text       |                                |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
