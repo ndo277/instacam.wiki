@@ -52,10 +52,11 @@
 * user_id references users
 * post_id references posts
 
-| comments    |            |                                |
+## `comments`
+
+| column name | data type  | details                        |
 |-------------|------------|--------------------------------|
-| **column name** | **data type**  | **details**                        |
-| id          | integer    | not null, indexed, primary key          |
+| id          | integer    | not null, indexed, primary key |
 | user_id     | integer    | not null, indexed, foreign key |
 | post_id     | integer    | not null, indexed, foreign key |
 | body        | text       | not null                       |
