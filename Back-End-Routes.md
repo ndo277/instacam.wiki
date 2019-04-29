@@ -21,7 +21,7 @@
 ### `posts`
   * `GET /api/posts` - return filtered posts
   * `GET /api/posts/:id` - return post
-  * `POST /api/posts - create post
+  * `POST /api/posts` - create post
   * `PATCH /api/posts/:id` - edit post
   * `DELETE /api/posts/:id` - remove post
 
