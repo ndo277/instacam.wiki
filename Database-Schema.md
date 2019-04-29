@@ -1,19 +1,4 @@
 
-|-----------------|-----------|---------------------------|
-
-| **column name**     | **data type** | **details**                   |
-| id              | integer   | not null, indexed, primary key     |
-| username        | string    | not null, indexed, unique |
-| name        | string    | limit: 30 |
-| email           | string    | not null, indexed, unique |
-| website        | string    |  |
-| bio        | string    | limit: 150  |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique                   |
-| phone_number      | string  |                   |
-| gender      | string  |                  |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
 
 | followings  |            |                                |
 |-------------|------------|--------------------------------|
