@@ -18,7 +18,7 @@
 
 | column name | data type  | details                        |
 |-------------|------------|--------------------------------|
-| id          | integer    | not null, primary key          |
+| id          | integer    | not null, indexed, primary key          |
 | follower_id | integer    | not null, indexed, foreign key |
 | followee_id | integer    | not null, indexed, foreign key |
 | created_at  | datetime   | not null                       |
