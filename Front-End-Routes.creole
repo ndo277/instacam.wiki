@@ -1,11 +1,3 @@
-### Component Organization
-* Root
-  * App
-    * Navigation Bar
-    * Main Component
-      * Post Component
-        * Comment Component
-
 ### Routes
 *  `/` when not logged in
   * Splash
