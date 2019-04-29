@@ -32,7 +32,7 @@
       3: {
         id: 3,
         user_id: 2,
-        cpation: "Dinner with bae"
+        caption: "Dinner with bae"
       }
     },
     likes: {
@@ -76,7 +76,7 @@
         id: 3,
         user_id: 1,
         post_id: 3,
-        body: "Congrats girl!!"
+        body: "Lookin' good!!"
       }
     }
   },
