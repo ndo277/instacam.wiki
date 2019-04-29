@@ -1,14 +1,14 @@
 Routes
 *  /  (when not logged in)
-  * Splash
+    * Splash
 *  /  (when logged in)
-  * Feed
+    * Feed
 * /signup
-  * Sign Up Form
+    * Sign Up Form
 *  /login
-  * Session Form
+    * Session Form
 * /:username
-  * Profile Page
-  * Post Index
+    * Profile Page
+    * Post Index
 * `/posts/new` 
-  * Post Form
+    * Post Form
