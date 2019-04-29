@@ -14,10 +14,11 @@
 | created_at      | datetime   | not null                  |
 | updated_at      | datetime   | not null                  |
 
+## `followings`
 
-
-| **column name** | **data type**  | **details**                        |
-| id | integer    | not null, indexed, primary key |
+| column name | data type  | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
 | follower_id | integer    | not null, indexed, foreign key |
 | followee_id | integer    | not null, indexed, foreign key |
 | created_at  | datetime   | not null                       |
