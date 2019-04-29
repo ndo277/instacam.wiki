@@ -39,10 +39,11 @@
 
 * user_id references users
 
-| likes       |            |                                |
+## `likes`
+
+| column name | data type  | details                        |
 |-------------|------------|--------------------------------|
-| **column name** | **data type**  | **details**                        |
-| id          | integer    | not null, indexed, primary key          |
+| id          | integer    | not null, indexed, primary key |
 | user_id     | integer    | not null, indexed, foreign key |
 | post_id     | integer    | not null, indexed, foreign key |
 | created_at  | datetime   | not null                       |
