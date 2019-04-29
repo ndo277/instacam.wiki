@@ -1,5 +1,5 @@
-Routes
-*  /  (when not logged in)
+### Routes
+*  `/`  (when not logged in)
     * Splash
 *  /  (when logged in)
     * Feed
