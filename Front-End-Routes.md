@@ -11,9 +11,9 @@
     * Profile Page
     * Post Index
 * `/:username/followers`
-    * Followers Index
+    * Followers Index for User
 * `/:username/following`
-    * Following Index
+    * Following Index for User
 * `/posts/new` 
     * Post Form
 * `/posts/:postId` 
