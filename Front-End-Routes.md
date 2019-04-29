@@ -18,8 +18,6 @@
     * Post Form
 * `/posts/:postId` 
     * Post Show
-* `/posts/new` 
-    * Post Form
 *  `/posts/:postId/edit`
     * Edit Post
 
