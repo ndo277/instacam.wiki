@@ -15,7 +15,7 @@
 | updated_at      | datetime   | not null                  |
 
 
-|-------------|------------|--------------------------------|
+
 | **column name** | **data type**  | **details**                        |
 | id | integer    | not null, indexed, primary key |
 | follower_id | integer    | not null, indexed, foreign key |
