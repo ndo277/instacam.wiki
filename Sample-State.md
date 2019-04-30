@@ -21,61 +21,61 @@
     posts: {
       1: {
         id: 1,
-        user_id: 1,
+        userId: 1,
         caption: "Let's go Warriors!"
       },
       2: {
         id: 2,
-        user_id: 3,
+        userId: 3,
         caption: "Had a great time with some friends in SF"
       },
       3: {
         id: 3,
-        user_id: 2,
+        userId: 2,
         caption: "Dinner with bae"
       }
     },
     likes: {
       1: {
         id: 1,
-        user_id: 2,
-        post_id: 3
+        userId: 2,
+        postId: 3
       },
       2: {
         id: 2,
-        user_id: 1,
-        post_id: 2
+        userId: 1,
+        postId: 2
       }
     },
     followings: {
       1: {
         id: 1,
-        follower_id: 3,
-        followee_id: 1
+        followerId: 3,
+        followeeId: 1
       },
       2: {
         id: 2,
-        follower_id: 1,
-        followee_id: 2
+        followerId: 1,
+        followeeId: 2
       }
     },
     comments: {
       1: {
         id: 1,
-        user_id: 2,
-        post_id: 1,
+        userId: 2,
+        postId: 1,
         body: "Nice one!"
       },
       2: {
         id: 2,
-        user_id: 3,
-        post_id: 2,
+        userId: 3,
+        postId: 2,
         body: "tfti"
       },
       3: {
         id: 3,
-        user_id: 1,
-        post_id: 3,
+        userId: 1,
+        postId: 3,
         body: "Lookin' good!!"
       }
     }
@@ -85,7 +85,7 @@
     comment: ["Comment cannot be blank."]
   },
   session: {
-    current_user_id: 1
+    currentUserId: 1
   }
 };
 ```
