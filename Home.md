@@ -1,4 +1,4 @@
-Welcome to the instacam wiki!
+Welcome to the instacam wiki! Instacam (clone of Instagram) is a social media app where users post images. Posts can be seen by users' followers on image feeds or on profile pages. Posts can have image captions, comments, and likes.
 
 ## Instacam Design Documents
 
