@@ -2,9 +2,10 @@
 
 | column name     | data type  | details                   |
 |-----------------|------------|---------------------------|
-| `id`              | integer    | not null, primary key     |
+| `id`              | integer    | not null, primary key, indexed     |
 | `username`        | string     | not null, unique, indexed |
 | `email`           | string     | not null, unique, indexed |
+| `session token`           | string     | not null, unique, indexed |
 | `password_digest` | string     | not null                  |
 | `display_name`    | string     | limit: 30                 |
 | `bio`             | string     | limit: 150                |
