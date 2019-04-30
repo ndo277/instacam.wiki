@@ -24,8 +24,8 @@
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
-* follower_id references users
-* followee_id references users
+* `follower_id` references `users`
+* `followee_id` references `users`
 
 ## `posts`
 
@@ -37,7 +37,7 @@
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
-* user_id references users
+* `user_id` references `users`
 
 ## `likes`
 
@@ -49,8 +49,8 @@
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
-* user_id references users
-* post_id references posts
+* `user_id` references `users`
+* `post_id` references `posts`
 
 ## `comments`
 
@@ -63,5 +63,5 @@
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
-* user_id references users
-* post_id references posts
+* `user_id` references `users`
+* `post_id` references `posts`
