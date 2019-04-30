@@ -47,6 +47,7 @@
 | `id`          | integer    | not null, indexed, primary key |
 | `user_id`     | integer    | not null, indexed, foreign key |
 | `post_id`     | integer    | not null, indexed, foreign key |
+| `user_id`, `post_id`     |     | unique, indexed |
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
