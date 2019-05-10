@@ -2,7 +2,7 @@ Welcome to the Instacam wiki! Instacam (clone of Instagram) is a social media ap
 
 ## Instacam Design Documents
 
-[Instacam Live](www.google.com)
+[Instacam Live](https://instacam-1.herokuapp.com/)
 
 * [MVP List](https://github.com/ndo277/instacam/wiki/MVP-List)
 * [Database Schema](https://github.com/ndo277/instacam/wiki/Database-Schema)
