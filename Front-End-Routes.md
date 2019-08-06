@@ -7,15 +7,11 @@
     * Sign Up Form
 *  `/login`
     * Session Form
-* `/:username`
+* `/users/:id`
     * Profile Page
     * Post Index
-* `/:username/followers`
-    * Followers Index for User
-* `/:username/following`
-    * Following Index for User
-* `/posts/new` 
-    * Post Form
+* `/users/:id/edit`
+    * Edituser profile
 * `/posts/:postId` 
     * Post Show
 *  `/posts/:postId/edit`
