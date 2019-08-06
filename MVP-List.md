@@ -27,7 +27,7 @@ Instacam (clone of Instagram) is a social media app where users post images. Pos
   * Logged in users can follow other users
   * Logged in users can see who they are following
   * Logged in users can see who is following them
-  * Logged in users have a private dashboard that displays their own posts and posts of users they are following
+  * Logged in users have a private dashboard that displays posts of users they are following
   * Logged in users have a profile that displays all of their posts
 
 **7. Production README (5/10/2019, 1 day)**
