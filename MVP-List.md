@@ -22,7 +22,6 @@ Instacam (clone of Instagram) is a social media app where users post images. Pos
   * Logged in users can comment on posts
   * Logged in users can delete their own comments
   * Comment count is displayed for each post
-  * Some comments become hidden after a certain amount is exceeded
 
 **6. Following / Post Feed Dashboard (5/10/2019, 1 day)**
   * Logged in users can follow other users
